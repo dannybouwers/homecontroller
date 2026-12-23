@@ -10,7 +10,7 @@ networks:
 
 services:
     unifi:
-        image: linuxserver/unifi-network-application:10.6.109
+        image: linuxserver/unifi-network-application:10.6.111
         hostname: unifi
         container_name: unifi
         secrets:
